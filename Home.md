@@ -18,7 +18,7 @@ Este desarrollo no busca ningún fin comercial. Solo es empleado para proporcion
 [Cuzzle](http://cuzzle-90eef.firebaseapp.com/game)
 
 ## ¿Quieres saber más del diseño?
-
+![Cuzzle](https://raw.githubusercontent.com/Developodo/Cuzzle/main/PWA%20(Ionic%20Angular).png)
 
 ## ¿Quieres ponerte en contacto con el desarrollador? 
 [Developodo](https://www.linkedin.com/in/carlos-serrano-75649919/)

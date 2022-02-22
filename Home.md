@@ -20,6 +20,6 @@ Este desarrollo no busca ningún fin comercial. Solo es empleado para proporcion
 ## ¿Quieres saber más del diseño?
 
 
-¿Quieres ponerte en contacto con el desarrollador? 
+## ¿Quieres ponerte en contacto con el desarrollador? 
 [Developodo](https://www.linkedin.com/in/carlos-serrano-75649919/)
 

@@ -14,4 +14,12 @@ Este desarrollo no busca ningún fin comercial. Solo es empleado para proporcion
 * API Restful
 * Desarrollo por Componentes
 
+## ¿Quieres probarlo?
+[Cuzzle](http://cuzzle-90eef.firebaseapp.com/game)
+
+## ¿Quieres saber más del diseño?
+
+
+¿Quieres ponerte en contacto con el desarrollador?
+[Developodo](https://www.linkedin.com/in/carlos-serrano-75649919/)
 
